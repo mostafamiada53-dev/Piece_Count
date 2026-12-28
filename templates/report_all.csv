@@ -1,0 +1,12 @@
+machine,process,machineId,standardProcessId,truth_total,days_used,predicted,truth_cov,mean_daily_accuracy,status
+A007,PD0011,5e3ead42afe2e45b4b035746,5d77fe092d1ac408db96988e,11425,3,2188.0,2151.0,97.6,OK (>=90%)
+S009,PP0058,5db0266eb1de141254cc9d8d,5d77fe092d1ac408db969862,9190,7,4693.0,4781.0,87.6,BELOW 90%
+O010,PP0026,5db02982b1de141254cc9ff9,5d77fe092d1ac408db969842,8978,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)
+S260,PP0058,63d4c231e2689037703b2cad,5d77fe092d1ac408db969862,6864,0,,,,template exists but no day in range has enough covered hours/pieces to judge
+O010,PP0028,5db02982b1de141254cc9ff9,5d77fe092d1ac408db969844,5546,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)
+F007,PB0030,5f8d79c4df47ea043ddb1980,5d77fe082d1ac408db96978d,2765,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)
+W001,PD0013,5daedb50bf919601ef5bd050,5d77fe092d1ac408db969890,2275,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)
+S260,PP0105,63d4c231e2689037703b2cad,5dbd715303f77846e2b8d131,1496,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)
+F007,PB0031,5f8d79c4df47ea043ddb1980,5d77fe082d1ac408db96978e,924,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)
+S260,PP0228,63d4c231e2689037703b2cad,64806b9b9fc6e5c78b573de9,336,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)
+S260,PP0057,63d4c231e2689037703b2cad,5d77fe092d1ac408db969861,48,0,,,,NO TEMPLATE - needs enrollment (5-6 labelled pieces)

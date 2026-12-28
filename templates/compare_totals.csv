@@ -1,0 +1,10 @@
+machine,process,days,hours,factory,dtw_counted,dtw_accuracy,fp_counted,fp_accuracy,note
+W001,PD0013,6,18,1255.0,360.0,28.7,364.0,29.0,
+S260,PP0058,2,2,236.0,0.0,0.0,0.0,0.0,
+F007,PB0030,0,0,,,,,,no hour with sensor data on production days
+F007,PB0031,0,0,,,,,,no hour with sensor data on production days
+A007,PD0011,7,32,3769.0,6654.0,23.5,7128.0,10.9,
+S009,PP0058,7,52,6306.0,6221.0,98.7,5709.0,90.5,
+S260,PP0105,2,3,448.0,882.0,3.1,882.0,3.1,
+S260,PP0228,1,1,252.0,175.0,69.4,175.0,69.4,
+O010,PP0028,1,1,218.0,521.0,0.0,521.0,0.0,

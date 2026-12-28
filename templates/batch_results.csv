@@ -1,0 +1,37 @@
+machine,process,labels,enrolled,judged_days,fewshot_acc,calibrated_acc,ops,note,labels_from,labels_to,machine_id,process_id,session_from,session_to
+W001,PD0013,1678,yes (6/6),1,26.9,,,too few judged days to calibrate and test,10-15,12-15,5daedb50bf919601ef5bd050,5d77fe092d1ac408db969890,2026-10-19T11:17:41,2026-10-19T11:19:01
+S260,PP0058,761,yes (4/6),0,,,,"no day with >= 3 h of sensor data and >= 400 real pieces (sensor data on 2 of 7 production days; best day: 1 h, 178 real pieces)",11-09,12-15,63d4c231e2689037703b2cad,5d77fe092d1ac408db969862,2026-12-15T07:46:22,2026-12-15T07:50:25
+F007,PB0030,737,yes (16/6),0,,,,"no day with >= 3 h of sensor data and >= 400 real pieces (sensor data on 0 of 6 production days; best day: 0 h, 0 real pieces)",08-25,11-25,5f8d79c4df47ea043ddb1980,5d77fe082d1ac408db96978d,2026-08-26T07:33:15,2026-08-26T07:35:20
+64cda3,57797b,630,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",11-07,11-24,60b5f6020f0e6c12d664cda3,652532842164723b4b57797b,,
+F007,PB0031,589,yes (5/6),0,,,,"no day with >= 3 h of sensor data and >= 400 real pieces (sensor data on 0 of 2 production days; best day: 0 h, 0 real pieces)",10-20,11-12,5f8d79c4df47ea043ddb1980,5d77fe082d1ac408db96978e,2026-11-09T06:07:58,2026-11-09T06:09:36
+64cda3,447f49,295,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",11-10,11-24,60b5f6020f0e6c12d664cda3,65029e10014d2efd6f447f49,,
+e0e069,1ddf5e,290,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",11-12,11-21,63d24369dcfad0498fe0e069,5db43386448bbe40b11ddf5e,,
+A007,PD0011,287,yes (12/6),3,0.5,,,too few judged days to calibrate and test,12-12,12-22,5e3ead42afe2e45b4b035746,5d77fe092d1ac408db96988e,2026-12-12T10:54:18,2026-12-12T10:56:20
+S009,PP0058,261,yes (6/6),7,90.0,89.3,1.0,,12-16,12-22,5db0266eb1de141254cc9d8d,5d77fe092d1ac408db969862,2026-12-20T08:18:15,2026-12-20T08:21:54
+e0e069,c0a19f,240,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",11-12,11-21,63d24369dcfad0498fe0e069,6223623c0cf03042b1c0a19f,,
+64cda3,969736,209,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",11-02,11-05,60b5f6020f0e6c12d664cda3,5d77fe082d1ac408db969736,,
+S260,61770f,203,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),10-20,10-20,63d4c231e2689037703b2cad,678514e5a20e56bf4b61770f,,
+S260,b6092f,202,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),09-21,11-03,63d4c231e2689037703b2cad,69a2bff3c21cf842e7b6092f,,
+S260,PP0105,151,yes (5/6),0,,,,"no day with >= 3 h of sensor data and >= 400 real pieces (sensor data on 2 of 6 production days; best day: 2 h, 336 real pieces)",12-12,12-15,63d4c231e2689037703b2cad,5dbd715303f77846e2b8d131,2026-12-15T09:03:25,2026-12-15T09:07:59
+b07eb6,9696b0,132,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",08-18,10-21,60532b91b19d420b2fb07eb6,5d77fe082d1ac408db9696b0,,
+S260,969851,130,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),10-22,11-01,63d4c231e2689037703b2cad,5d77fe092d1ac408db969851,,
+S260,7758d4,122,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),08-12,08-14,63d4c231e2689037703b2cad,62444590a9316b37027758d4,,
+S260,969880,108,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),10-19,10-19,63d4c231e2689037703b2cad,5d77fe092d1ac408db969880,,
+S260,4bd368,104,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),10-14,10-14,63d4c231e2689037703b2cad,6188db1838d38e25bc4bd368,,
+S260,32a3a2,102,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),09-24,10-12,63d4c231e2689037703b2cad,615d6ae11b14c435ef32a3a2,,
+S260,969870,101,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),10-17,10-18,63d4c231e2689037703b2cad,5d77fe092d1ac408db969870,,
+S260,PP0228,100,yes (6/6),0,,,,"no day with >= 3 h of sensor data and >= 400 real pieces (sensor data on 1 of 2 production days; best day: 1 h, 252 real pieces)",12-12,12-12,63d4c231e2689037703b2cad,64806b9b9fc6e5c78b573de9,2026-12-12T06:34:36,2026-12-12T06:38:27
+e0e069,969861,87,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",10-21,10-21,63d24369dcfad0498fe0e069,5d77fe092d1ac408db969861,,
+e0e069,PP0058,82,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",10-22,11-05,63d24369dcfad0498fe0e069,5d77fe092d1ac408db969862,,
+S260,96982e,61,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),12-09,12-10,63d4c231e2689037703b2cad,5d77fe092d1ac408db96982e,,
+e0e069,b3bb11,57,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",12-08,12-08,63d24369dcfad0498fe0e069,6707b9791dc4a095d2b3bb11,,
+S260,969861,51,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),12-09,12-15,63d4c231e2689037703b2cad,5d77fe092d1ac408db969861,,
+S260,2829bb,50,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),11-04,11-04,63d4c231e2689037703b2cad,69a5810aa7dded46022829bb,,
+S260,969879,35,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),09-23,10-07,63d4c231e2689037703b2cad,5d77fe092d1ac408db969879,,
+b07eb6,901fa1,31,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",11-02,11-02,60532b91b19d420b2fb07eb6,6028eff05c7fce7132901fa1,,
+S260,35b94b,31,no,0,,,,factory CSV has this machine but its process is 'unmapped' (not linked to a standard process),10-25,10-25,63d4c231e2689037703b2cad,67431ae28048959e2d35b94b,,
+e0e069,b9d3a6,30,no,0,,,,"this machine does not appear in the factory CSV although its labels are inside the CSV period: device not sensor-enabled, or no scans",12-09,12-09,63d24369dcfad0498fe0e069,6b180045ecb3d02facb9d3a6,,
+O010,PP0028,9,yes (5/6),0,,,,"no day with >= 3 h of sensor data and >= 400 real pieces (sensor data on 1 of 6 production days; best day: 1 h, 218 real pieces)",12-21,12-21,5db02982b1de141254cc9ff9,5d77fe092d1ac408db969844,2026-12-21T11:44:29,2026-12-21T11:46:24
+S260,e26155,2,no,0,,,,fewer than 5 labels with sensor data,09-21,09-27,63d4c231e2689037703b2cad,5e5e56767a89a45e13e26155,,
+S260,5606c3,2,no,0,,,,fewer than 5 labels with sensor data,09-08,09-09,63d4c231e2689037703b2cad,63e8ad98787dd02dc25606c3,,
+S260,49cc2b,1,no,0,,,,fewer than 5 labels with sensor data,12-09,12-09,63d4c231e2689037703b2cad,65ed6f4f9d8c9ebb8049cc2b,,

@@ -1,0 +1,12 @@
+day,hrs,gap_h,pred_cov,truth_cov,err_cov_pct,acc_cov_pct,predicted,truth,error_pct,no_match_runs,other_pieces,note
+2026-12-12,6,6,792,806,-1.7,98.3,932,1328,-29.8,70,36,SENSOR FLAG: 6 of 12 working hours have no/partial data
+2026-12-13,9,3,1351,1382,-2.2,97.8,1460,1522,-4.1,89,0,SENSOR FLAG: 3 of 12 working hours have no/partial data
+2026-12-14,7,5,728,763,-4.6,95.4,910,1015,-10.3,274,0,SENSOR FLAG: 5 of 12 working hours have no/partial data
+2026-12-15,2,10,174,206,-15.5,84.5,299,951,-68.6,116,0,SENSOR FLAG: 10 of 12 working hours have no/partial data
+2026-12-16,0,12,0,0,,,0,1043,-100.0,0,0,data present (122 s) but no active run above the idle threshold
+2026-12-17,1,11,94,71,32.4,67.6,131,730,-82.1,138,0,SENSOR FLAG: 11 of 12 working hours have no/partial data
+2026-12-18,0,12,,,,,,1018,,,0,no sensor packets found (scoped to the process: try --no-scope)
+2026-12-19,2,10,160,314,-49.0,51.0,204,314,-35.0,125,0,SENSOR FLAG: 10 of 12 working hours have no/partial data
+2026-12-20,0,12,,,,,,1410,,,0,no sensor packets found (scoped to the process: try --no-scope)
+2026-12-21,0,12,0,0,,,322,1048,-69.3,101,175,sensor data too patchy: no hour has >= 85% of its samples
+2026-12-22,5,7,248,227,9.3,90.7,347,1046,-66.8,35,0,SENSOR FLAG: 7 of 12 working hours have no/partial data
